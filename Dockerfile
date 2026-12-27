@@ -1,6 +1,6 @@
 # Pinned by digest for reproducible, tamper-evident builds. Update the digest to pull a patched base
 # (python:3.15-slim). Dependabot (.github/dependabot.yml) proposes digest bumps automatically.
-FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 LABEL org.opencontainers.image.title="Aurora IR Web" \
       org.opencontainers.image.source="https://github.com/setecstuff/aurorair-web" \
